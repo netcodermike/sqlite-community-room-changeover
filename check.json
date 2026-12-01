@@ -1,0 +1,40 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "sample": "sample.json",
+  "invalid": "invalid.json",
+  "expected": [
+    [
+      "meeting",
+      null,
+      "first_booking"
+    ],
+    [
+      "class",
+      15,
+      "ready"
+    ],
+    [
+      "opening",
+      null,
+      "first_booking"
+    ],
+    [
+      "nested",
+      -70,
+      "overlap"
+    ],
+    [
+      "workshop",
+      10,
+      "short_changeover"
+    ],
+    [
+      "lesson",
+      20,
+      "ready"
+    ]
+  ]
+}

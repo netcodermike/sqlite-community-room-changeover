@@ -1,0 +1,50 @@
+{
+  "rooms": [
+    {
+      "room": "Harbor",
+      "changeoverMinutes": 20
+    },
+    {
+      "room": "Annex",
+      "changeoverMinutes": 10
+    }
+  ],
+  "bookings": [
+    {
+      "room": "Harbor",
+      "id": "workshop",
+      "begins": "2026-12-03T10:40-05:00",
+      "ends": "2026-12-03T11:15-05:00"
+    },
+    {
+      "room": "Harbor",
+      "id": "opening",
+      "begins": "2026-12-03T09:00-05:00",
+      "ends": "2026-12-03T10:30-05:00"
+    },
+    {
+      "room": "Harbor",
+      "id": "nested",
+      "begins": "2026-12-03T09:20-05:00",
+      "ends": "2026-12-03T09:40-05:00"
+    },
+    {
+      "room": "Harbor",
+      "id": "lesson",
+      "begins": "2026-12-03T11:35-05:00",
+      "ends": "2026-12-03T12:00-05:00"
+    },
+    {
+      "room": "Annex",
+      "id": "meeting",
+      "begins": "2026-12-03T09:00-05:00",
+      "ends": "2026-12-03T10:00-05:00"
+    },
+    {
+      "room": "Annex",
+      "id": "class",
+      "begins": "2026-12-03T15:15Z",
+      "ends": "2026-12-03T15:45Z"
+    }
+  ]
+}
